@@ -6,7 +6,7 @@ export default function VendorCard({ vendor }: { vendor: Vendor }) {
     <article className="vendor-card">
       <Link href={`/vendors/${vendor.slug}`} className="vendor-image-link" aria-label={`View ${vendor.name}`}>
         <div className="vendor-image" style={{ backgroundImage: `url("${vendor.image}")` }} role="img" aria-label={vendor.imageAlt}>
-          <span className="demo-tag">Sample listing</span>
+        {vendor.isSample !== false && <span className="demo-tag">Sample listing</span>}
           <span className="save-mark" aria-hidden="true">♡</span>
         </div>
       </Link>

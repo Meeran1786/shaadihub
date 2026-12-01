@@ -1,4 +1,5 @@
 export type Vendor = {
+  id?: string;
   slug: string;
   name: string;
   category: string;
@@ -16,6 +17,8 @@ export type Vendor = {
   experience: string;
   packages: { name: string; price: string; detail: string }[];
   highlights: string[];
+  isSample?: boolean;
+  reviews?: { rating: number; title: string; feedback: string }[];
 };
 
 // Demo listings only. Replace with approved vendor records before launch.
